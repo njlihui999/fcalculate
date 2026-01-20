@@ -8,7 +8,7 @@ class CodeLineCounter(QMainWindow):
     def __init__(self):
         super().__init__()
         self.init_ui()
-        
+    #test
     def init_ui(self):
         # 设置窗口标题和大小
         self.setWindowTitle('代码行统计工具')
