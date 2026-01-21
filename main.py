@@ -3,12 +3,12 @@ from PyQt5.QtWidgets import (QApplication, QMainWindow, QPushButton,
                             QLabel, QVBoxLayout, QHBoxLayout, QWidget, 
                             QFileDialog, QTextEdit, QGroupBox)
 from PyQt5.QtCore import Qt
-
+#dev modify
 class CodeLineCounter(QMainWindow):
     def __init__(self):
         super().__init__()
         self.init_ui()
-    #test bugfix
+    #test func dev
     def init_ui(self):
         # 设置窗口标题和大小
         self.setWindowTitle('代码行统计工具')
